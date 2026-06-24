@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "D:\\Python_SDK\\python3.10.4\\python.exe",
+    "open-in-browser.default": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "liveServer.settings.CustomBrowser": "chrome"
+}
