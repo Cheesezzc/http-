@@ -6,7 +6,7 @@ from config import BASE_URL
 @allure.step('解析请求数据')
 def analyse_case(case):
         methed=case["method"]
-        url=BASE_URL+case["url"]
+        url=BASE_URL+case["path"]
         headers=eval(case["headers"]) if isinstance(case["headers"],str) else None
         params=eval(case["params"]) if isinstance(case["params"],str) else None
         data=eval(case["data"]) if isinstance(case["data"],str) else None

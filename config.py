@@ -1,6 +1,6 @@
-BASE_URL='http://localhost:8080'
+BASE_URL='http://60.204.225.104:9632'
 
-EXCEL_FILE='C:\Users\Cheese\Desktop\测试用例表.xlsx'
+EXCEL_FILE='data/测试用例表.xlsx'
 SHEET_NAME='Sheet1'
 
 

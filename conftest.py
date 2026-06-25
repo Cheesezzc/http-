@@ -1,35 +1,35 @@
-import pytest
-import pymysql
-from config import *
+# import pytest
+# import pymysql
+# from config import *
 
-@pytest.fixture(scope='session',autouse=True)
-def a():
-    print('初始化')
-
-
-    yield
+# @pytest.fixture(scope='session',autouse=True)
+# def a():
+#     print('初始化')
 
 
-    #销毁冗余数据
-    sqls=['delete from user',
-         'delete from role',
-         'delete from user_role',
-        ]
+#     yield
 
-    conn = pymysql.connect(
-                host=DB_HOST,
-                port=DB_PORT,
-                user=DB_USER,
-                password=DB_PASSWORD,
-                database=DB_NAME,
-                charset=DB_CHARSET,
-                autocommit=True
-            )
 
-    cursor = conn.cursor()
+#     #销毁冗余数据
+#     sqls=['delete from user',
+#          'delete from role',
+#          'delete from user_role',
+#         ]
 
-    for sql in sqls:
-       cursor.execute(sql)
+#     conn = pymysql.connect(
+#                 host=DB_HOST,
+#                 port=DB_PORT,
+#                 user=DB_USER,
+#                 password=DB_PASSWORD,
+#                 database=DB_NAME,
+#                 charset=DB_CHARSET,
+#                 autocommit=True
+#             )
 
-    cursor.close()
-    conn.close()
+#     cursor = conn.cursor()
+
+#     for sql in sqls:
+#        cursor.execute(sql)
+
+#     cursor.close()
+#     conn.close()

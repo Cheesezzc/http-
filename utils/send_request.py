@@ -5,7 +5,7 @@ from config import *
 
 
 @allure.step('发送http请求')
-def send_http_request(request_data):
+def send_http_request(**request_data):
     res=requests.request(**request_data)
     return res
 
